@@ -1,0 +1,131 @@
+/* Define CSS Variables */
+:root {
+    --primary-color: #007bff; /* Blue color */
+    --secondary-color: #ff5722; /* Orange color */
+    --background-color: #f4f4f4; /* Light grey background */
+    --text-color: #333; /* Dark grey text color */
+    --highlight-color: #ffe57f; /* Light yellow highlight */
+    --link-color: #007bff; /* Blue color for links */
+    --link-hover-color: #0056b3; /* Darker blue for link hover */
+    --transition-speed: 0.3s; /* Transition duration */
+}
+
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    background: linear-gradient(
+        rgba(172, 172, 245, 0.37), /* Dark Blue Transparent Overlay */
+        rgba(248, 248, 248, 0.514)
+    ),  url(assest/img/img14.jpg)no-repeat center center ;
+    background-size: cover;
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-top: 20px;
+    font-size: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+p {
+    text-align: center;
+    margin: 20px auto;
+    padding: 0 10px;
+    max-width: 800px;
+}
+
+/* Instructions List */
+ul {
+    list-style-type: none;
+    margin: 20px auto;
+    padding: 0;
+    max-width: 600px;
+    background: var(--background-color);
+    border: 1px solid var(--primary-color); /* Border around the list */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+ul li {
+    margin: 15px 20px;
+    padding: 10px;
+    background: var(--highlight-color); /* Background color for list items */
+    border-radius: 5px;
+    font-size: 1rem;
+    line-height: 1.5;
+    transition: background-color var(--transition-speed), transform var(--transition-speed);
+}
+
+ul li:hover {
+    background-color: var(--secondary-color); /* Change background on hover */
+    color: #fff; /* Change text color on hover */
+    transform: scale(1.02); /* Slightly scale up on hover */
+}
+
+/* Start Exam Button */
+a {
+    display: inline-block;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: #fff;
+    background-color: var(--secondary-color);
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color var(--transition-speed), transform var(--transition-speed);
+    margin: 20px auto;
+    display: block;
+    max-width: 200px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+a:hover {
+    background-color: var(--link-hover-color); /* Darker blue on hover */
+    transform: translateY(-3px); /* Slightly lift the button on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    p {
+        font-size: 1rem;
+        padding: 0 20px;
+    }
+
+    ul {
+        padding-left: 20px;
+        margin: 10px auto;
+    }
+
+    ul li {
+        font-size: 0.9rem;
+    }
+
+    a {
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+}
+
+/* Animation for the Page Load */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+body {
+    animation: fadeIn 1s ease-out;
+}

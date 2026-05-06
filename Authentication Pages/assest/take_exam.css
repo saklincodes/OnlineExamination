@@ -1,0 +1,153 @@
+/* take_exam.css */
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.exam-title {
+    font-size: 24px;
+    color: #3498db;
+    margin: 0;
+}
+
+.main-content {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.exam-details {
+    margin-bottom: 10px;
+}
+
+.exam-duration, .time-remaining {
+    font-size: 16px;
+    color: #555;
+}
+
+.time-remaining {
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+.questions-section {
+    margin-top: 10px;
+}
+
+/* Question Styling */
+.question-item {
+    margin-bottom: 10px;
+    padding: 8px;
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.question-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.question-text {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.options {
+    margin-left: 10px;
+}
+
+/* Adjusted Option Label Styles */
+.option-label {
+    display: block;
+    margin-bottom: 3px; /* Reduced gap between options */
+    font-size: 13px;
+    color: #555;
+    background: #f9f9f9;
+    border-radius: 4px;
+    padding: 4px 6px; /* Adjusted padding for smaller size */
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.option-label:hover {
+    background: #3498db;
+    color: #ffffff;
+}
+
+input[type="radio"] {
+    margin-right: 4px; /* Reduced margin for smaller gap */
+    cursor: pointer;
+}
+
+/* Submit Button */
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #3498db;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit-button:hover {
+    background-color: #2980b9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.submit-button:active {
+    background-color: #1e7f9b;
+}
+
+
+
+.attempt-message {
+    background-color: #f8d7da; /* Light red background for warning */
+    color: #721c24; /* Dark red text color */
+    border: 1px solid #f5c6cb; /* Red border */
+    border-radius: 5px; /* Rounded corners */
+    padding: 20px; /* Space inside the box */
+    margin: 20px; /* Space outside the box */
+    text-align: center; /* Center align text */
+}
+
+.message-text {
+    font-size: 18px; /* Font size for the message */
+    font-weight: bold; /* Make the text bold */
+}
+
+.back-link {
+    display: inline-block; /* Display as an inline block */
+    margin-top: 10px; /* Space above the link */
+    color: #155724; /* Dark green color for the link */
+    text-decoration: none; /* Remove underline from the link */
+    font-size: 16px; /* Font size for the link */
+}
+
+.back-link:hover {
+    text-decoration: underline; /* Underline the link on hover */
+}

@@ -1,0 +1,107 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px 0; /* Add padding at the top and bottom */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align items to the top with some gap */
+    min-height: 100vh; /* Ensure the body takes the full height of the viewport */
+}
+
+/* Dashboard Container */
+.dashboard {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 40px 30px; /* Increase padding for more space inside the container */
+    box-sizing: border-box;
+    margin-top: 20px; /* Add space from the top of the viewport */
+    margin-bottom: 20px; /* Add space from the bottom of the viewport */
+}
+
+/* Header */
+.dashboard h1 {
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #555;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+textarea, input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px; /* Increase the gap between form fields */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+textarea:focus, input[type="text"]:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+}
+
+/* Button Styles */
+button[type="submit"], .btn-back {
+    padding: 12px;
+    background-color: #007bff;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-transform: uppercase;
+    margin-top: 10px;
+    margin-bottom: 10px; /* Add space below the buttons */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button[type="submit"]:hover, .btn-back:hover {
+    background-color: #0056b3;
+    transform: scale(1.02);
+}
+
+/* Back Button Specific Styles */
+.btn-back {
+    background-color: #6c757d;
+}
+
+.btn-back:hover {
+    background-color: #5a6268;
+}
+
+/* Additional Effects */
+.dashboard:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,119 @@
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    background: linear-gradient(
+            rgba(179, 179, 234, 0.402), /* Dark Blue Transparent Overlay */
+            rgba(248, 248, 248, 0.514)
+        ), url(img/img13.jpg) no-repeat center center ;
+        background-size: cover;
+}
+
+/* Container for the profile form */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #d2ebfc00;
+    
+}
+
+/* Heading */
+h1 {
+    color: #050505; /* Match sidebar color */
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-size: 30px;
+    text-align: center;
+}
+
+/* Message */
+.message {
+    color: #28a745; /* Success message color */
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* Form Styles */
+form {
+    background-color: #004d994c;
+    padding: 20px;
+    border: 1px solid #00d5ff;
+    border-radius: 8px;
+    box-shadow: 0 2px 20px rgba(94, 196, 247, 0.758);
+    width: 100%;
+    max-width: 500px;
+    background: linear-gradient(
+        rgba(140, 205, 255, 0.317), /* Dark Blue Transparent Overlay */
+        rgba(248, 248, 248, 0.514));
+    border: 1px solid #67e8f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px #67e8f9b2;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="date"],
+form input[type="password"] {
+    width: 100%;
+    padding: 7px;
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="date"]:focus,
+form input[type="password"]:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Back Link */
+.back-link {
+    background-color: #007bff;
+    color: white;
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    margin-left: 150px;
+    
+}
+
+.back-link:hover {
+    background-color: #0056b3;
+}

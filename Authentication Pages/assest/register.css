@@ -1,0 +1,154 @@
+/* Reset some default styles */
+body, h2, p, form, label, input, button, select {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Basic body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f3f4f6, #e0e4e8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background:url(img/img6.jpg)no-repeat center center fixed;
+    background-size: cover;
+
+}
+
+/* Form container styling */
+.form-container {
+    background-color: rgba(255, 255, 255, 0.648);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(11, 177, 207, 0.368);
+    padding: 30px;
+    width: 100%;
+    max-width: 400px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+/* Header styling */
+h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #333;
+    text-align: center;
+}
+
+/* Form element styling */
+label {
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.form-group {
+    margin-bottom: 7px;
+}
+
+/* Style for rows with two fields */
+.form-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-row .form-group {
+    width: 48%; /* 48% width for two fields per row */
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: #fff;
+    color: #555;
+}
+
+/* Add hover effect and focus effect for select */
+select:hover,
+input[type="text"]:hover,
+input[type="email"]:hover,
+input[type="password"]:hover,
+input[type="date"]:hover {
+    border-color: #007bff;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="date"]:focus,
+select:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.25);
+}
+
+/* Password container */
+.password-container {
+    position: relative;
+}
+
+/* Password input field */
+.password-container input[type="password"] {
+    padding-right: 40px; /* Extra space for the eye icon */
+}
+
+/* Toggle icon for password visibility */
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+}
+
+/* Button styling */
+button {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #0056b3;
+    transition: background-color 0.3s ease;
+}
+
+/* Error and success message styling */
+.error {
+    color: #d9534f;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.success {
+    color: #5bc0de;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Link styling */
+a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}

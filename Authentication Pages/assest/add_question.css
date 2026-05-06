@@ -1,0 +1,145 @@
+/* Reset some default styles */
+body, h2, form, label, input, select, button, a {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Basic body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f3f4f6, #e0e4e8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0;
+    background: linear-gradient(
+        rgba(111, 111, 237, 0.324), /* Dark Blue Transparent Overlay */
+        rgba(248, 248, 248, 0.514)
+    ), url(img/img12.jpg) no-repeat center center ;
+    background-size: cover;
+    
+}
+
+/* Container styling */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: linear-gradient(
+        rgba(140, 205, 255, 0.317), /* Dark Blue Transparent Overlay */
+        rgba(248, 248, 248, 0.514));
+    border: 1px solid #67e8f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px #67e8f9b2;
+}
+
+/* Header styling */
+h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Form group styling */
+.form-group {
+    margin-bottom: 5px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #555;
+}
+
+input[type="text"], 
+select {
+    width: 100%;
+    padding: 7px;
+    font-size: 16px;
+    border: 1px solid #ddddddb3;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    background-color: #f2f9fa4b;
+}
+
+input[type="text"]:focus, 
+select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.25);
+}
+
+/* Submit button styling */
+.btn-submit {
+    background-color: #007bff;
+    color: white;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+/* Dashboard button styling */
+.btn-dashboard {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px;
+    background-color: #28a745;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    text-decoration: none;
+    width: 100%;
+    font-size: 16px;
+}
+
+.btn-dashboard:hover {
+    background-color: #218838;
+}
+
+/* Error and success message styling */
+.error {
+    color: #d9534f;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.success {
+    color: #5cb85c;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Responsive layout */
+@media (max-width: 500px) {
+    .container {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    input[type="text"], 
+    select, 
+    .btn-submit, 
+    .btn-dashboard {
+        font-size: 14px;
+    }
+}

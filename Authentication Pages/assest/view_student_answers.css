@@ -1,0 +1,141 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background: linear-gradient(
+        rgba(172, 172, 245, 0.37), /* Dark Blue Transparent Overlay */
+        rgba(248, 248, 248, 0.514)
+    ), url(img/img13.jpg) no-repeat center center ;
+    background-size: cover;
+}
+
+h1 {
+    text-align: center;
+    color: #007bff;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Table Styles */
+table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+thead th {
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+    font-size: 1rem;
+}
+
+/* Hover Effect 
+tbody tr:hover {
+    background-color: #e8f7ff;
+}
+*/
+
+tbody td:last-child {
+    font-weight: bold;
+}
+
+/* Row styling for correct answers */
+.correct {
+    background-color: #aaf6bb; /* Light green for correct answers */
+}
+.correct:hover {
+    background-color: #64f183; /* Light green for correct answers */
+}
+
+/* Row styling for incorrect answers */
+.incorrect {
+    background-color: #fdbfc4; /* Light red for incorrect answers */
+}
+.incorrect:hover {
+    background-color: #f8959d; /* Light red for incorrect answers */
+}
+/* Row styling for unanswered questions */
+.unanswered {
+    background-color: #ffffff; /* White background for unanswered questions */
+}
+.unanswered:hover {
+    background-color: #cce2f7; /* White background for unanswered questions */
+}
+
+/* Link Styles */
+a {
+    display: block;
+    text-align: center;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 5px;
+    width: 150px;
+    font-size: 1rem;
+}
+
+a:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+        width: 100%;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tbody tr {
+        margin-bottom: 15px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+
+    tbody td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        text-transform: uppercase;
+        margin-right: 10px;
+    }
+}
